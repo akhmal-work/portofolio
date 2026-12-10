@@ -14,8 +14,8 @@
 --disp:"Inter Tight","Inter Display",Inter,"Helvetica Neue",Arial,sans-serif;--body:Montserrat,"Helvetica Neue",Arial,sans-serif;--mono:"JetBrains Mono","DejaVu Sans Mono",ui-monospace,monospace;color-scheme:dark}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:dark}}
 *{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0.12 0 0 0 -0.06'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23l)'/%3E%3C/svg%3E");color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55;overflow-x:hidden}
+html{background:#040b08}
+body{margin:0;background-color:#040b08;background-image:radial-gradient(ellipse 110% 900px at 75% 0,rgba(13,59,46,.95),rgba(8,43,33,.5) 45%,transparent 75%),linear-gradient(180deg,#082b21 0,#05100c 1100px,#040b08 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0.12 0 0 0 -0.06'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23l)'/%3E%3C/svg%3E");color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55;overflow-x:hidden}
 a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
 .wrap{padding-inline:max(16px,env(safe-area-inset-left,0px))}
@@ -145,7 +145,7 @@ footer .inner{padding-block:28px;display:flex;justify-content:space-between;gap:
 
 <header class="wrap"><div class="inner">
  <div class="lock">Akhmal Aditya<i>×</i>Midblock</div>
- <nav aria-label="Sections"><a href="#work">Work</a><a href="#data">Data</a><a href="#fit">Where it fits</a><a href="#pilot">Pilot</a><a href="#contact">Contact</a></nav>
+ <nav aria-label="Sections"><a href="#data">Data</a><a href="#fit">Where it fits</a><a href="#pilot">Pilot</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
  <a class="btn" style="padding:9px 14px;font-size:12.5px" href="https://akhmal-work.github.io/portofolio/" target="_blank" rel="noopener">Full portfolio ↗</a>
 </div></header>
 
@@ -164,18 +164,8 @@ footer .inner{padding-block:28px;display:flex;justify-content:space-between;gap:
  </div>
 </div></section>
 
-<section class="block wrap" id="work"><div class="inner">
- <div class="head"><div><span class="mono g">02 · The story side · Akhmal</span><h2>Sport, events, and the road.</h2></div>
-  <p>Concept, shooting, and post-production. From a training run to a full arena, at home or abroad.</p></div>
- <div class="tabs" id="tabs"></div>
- <div class="viewer">
-  <div class="screen" id="screen"></div>
-  <div class="case" id="case"></div>
- </div>
-</div></section>
-
 <section class="block wrap" id="data"><div class="inner">
- <div class="head"><div><span class="mono g">03 · The proof side · Midblock</span><h2>Football intelligence, from Jakarta.</h2></div>
+ <div class="head"><div><span class="mono g">02 · The proof side · Midblock</span><h2>Football intelligence, from Jakarta.</h2></div>
   <p>Midblock reads the game: every match, every player, measured against the right benchmark.</p></div>
  <div class="two">
   <div class="list">
@@ -197,7 +187,7 @@ footer .inner{padding-block:28px;display:flex;justify-content:space-between;gap:
 </div></section>
 
 <section class="block wrap" id="fit"><div class="inner">
- <div class="head"><div><span class="mono g">04 · Where it fits</span><h2>One team, three kinds of work.</h2></div>
+ <div class="head"><div><span class="mono g">03 · Where it fits</span><h2>One team, three kinds of work.</h2></div>
   <p>The same method, story backed by proof, works wherever sport and stories meet.</p></div>
  <div class="fit">
   <div class="card"><span class="mono g">A · Sport</span><h4>Player and training stories</h4>
@@ -216,7 +206,7 @@ footer .inner{padding-block:28px;display:flex;justify-content:space-between;gap:
 </div></section>
 
 <section class="block wrap" id="pilot"><div class="inner">
- <div class="head"><div><span class="mono g">05 · Start small</span><h2>One story. One review. Then decide.</h2></div>
+ <div class="head"><div><span class="mono g">04 · Start small</span><h2>One story. One review. Then decide.</h2></div>
   <p>A short pilot, so you can judge the work before any long commitment.</p></div>
  <div class="flow">
   <div class="step"><span class="mono">Step 1</span><h5>Question</h5><p>What do you want people to understand?</p></div>
@@ -232,13 +222,22 @@ footer .inner{padding-block:28px;display:flex;justify-content:space-between;gap:
  </div>
 </div></section>
 
+<section class="block wrap" id="work"><div class="inner">
+ <div class="head"><div><span class="mono g">05 · The story side · Akhmal</span><h2>Sport, events, and the road.</h2></div>
+  <p>Concept, shooting, and post-production. From a training run to a full arena, at home or abroad.</p></div>
+ <div class="tabs" id="tabs"></div>
+ <div class="viewer">
+  <div class="screen" id="screen"></div>
+  <div class="case" id="case"></div>
+ </div>
+</div></section>
+
 <section class="block contact wrap" id="contact"><div class="inner">
  <h2>Have a story in sport that needs <em>proof?</em></h2>
  <div>
-  <div class="crow"><div><span class="mono g">Sport &amp; data</span><b>Midblock</b><small>@midblockstats</small></div><a class="btn p" href="https://wa.me/6281211830287" target="_blank" rel="noopener">WhatsApp</a></div>
-  <div class="crow"><div><span class="mono g">Creative &amp; personal brand</span><b>Akhmal Aditya</b><small>@4k.hmal</small></div><a class="btn p" href="https://wa.me/6285187611090" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="crow"><div><span class="mono g">Talk to us</span><b>Akhmal Aditya</b><small>+62 851 8761 1090</small></div><a class="btn p" href="https://wa.me/6285187611090" target="_blank" rel="noopener">WhatsApp</a></div>
  </div>
- <p class="note">Two people to talk to, one plan behind it.</p>
+ <p class="note">One contact for the whole team: story and data.</p>
 </div></section>
 </main>
 <footer class="wrap"><div class="inner"><span>© 2026 Akhmal Aditya × Midblock</span><span>Indonesia · Ready to travel</span></div></footer>
