@@ -759,7 +759,7 @@ renderWall();setMode("All");
   size(); addEventListener("resize",size); if(document.fonts) document.fonts.ready.then(size);
   const ok=ALLVIDS.filter(x=>!x.nohero), pool=[...ok.filter(x=>x.orient==="landscape"),...ok.filter(x=>x.orient!=="landscape")].slice(0,8);
   if(!pool.length) return;
-  const still=matchMedia("(max-width:900px)").matches||matchMedia("(prefers-reduced-motion:reduce)").matches||(navigator.connection&&(navigator.connection.saveData||/(^|-)2g|3g/.test(navigator.connection.effectiveType||"")));
+  const still=matchMedia("(prefers-reduced-motion:reduce)").matches||(navigator.connection&&(navigator.connection.saveData||/(^|-)2g|3g/.test(navigator.connection.effectiveType||"")));
   if(still){
     const imgs=pool.slice(0,5).map((x,k)=>{const im=new Image(); im.alt=""; im.decoding="async"; im.src=posterOf(x.video); if(!k) im.className="on"; box.appendChild(im); return im;});
     if(matchMedia("(prefers-reduced-motion:reduce)").matches||imgs.length<2) return;
